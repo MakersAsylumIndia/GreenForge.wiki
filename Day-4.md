@@ -1,0 +1,3 @@
+Day 4
+
+Today was very similar to day 3, In the morning we ate breakfast and we started of with a morning briefing, then we talked about the power of Open source, and watched a video on a person and his daughter. Then we separated into our teams and started working on our project. We spent the time finishing our frame for laser cutting, help others, and CADing a few stuff, and updating our GitHub. Then, we had lunch and continued working with our team for the rest of the day.
