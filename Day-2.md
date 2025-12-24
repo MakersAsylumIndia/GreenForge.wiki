@@ -1,0 +1,3 @@
+Day 2
+
+In the morning we started of with a morning brief and an open space, where anyone could share whatever they wanted. After that,  we had a briefing on power tools, where we discussed about the different powered tools and what not to do and what you should do. after we spent the rest of the time till lunch working on one of the labs, Powered tools, 3d Printing, or Laser printing. After that, we all had lunch. After we all ate lunch, we continued the day with more or of the workshops till the end of the day. and at the end of the day we all had to update our GitHub and finish the 3d stamp which we were going to put on the stamp part which we were making during the woodworking shops.
